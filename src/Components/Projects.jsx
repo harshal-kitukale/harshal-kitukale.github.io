@@ -1,7 +1,7 @@
 import { Box, Heading, SimpleGrid } from "@chakra-ui/react";
 import React, { useEffect } from "react";
 import HelperProject from "../Helper/HelperProject";
-import Fade from "react-reveal/Fade";
+import Fade from "../Helper/Fade";
 
 const Projects = () => {
   return (

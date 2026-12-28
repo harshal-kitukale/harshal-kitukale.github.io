@@ -1,6 +1,5 @@
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-// import resume from "../../src/";
 import {
   Container,
   SimpleGrid,
@@ -16,7 +15,7 @@ import {
   HStack,
 } from "@chakra-ui/react";
 import { BiDownload } from "react-icons/bi";
-import Fade from "react-reveal/Fade";
+import Fade from "../Helper/Fade";
 
 const Feature = ({ text, icon, iconBg }) => {
   return (
@@ -35,10 +34,6 @@ const Feature = ({ text, icon, iconBg }) => {
     </Stack>
   );
 };
-function handleResume() {
-  window.location.href = `https://drive.google.com/uc?export=download&id=1KLxIssxzl7nxMnnAF9B-Muaf-URZUU85`;
-  // https://drive.google.com/file/d/1KLxIssxzl7nxMnnAF9B-Muaf-URZUU85/view?usp=drive_link
-}
 export default function Home() {
   // const { colorMode, toggleColorMode } = useColorMode(true);
   return (
@@ -70,7 +65,7 @@ export default function Home() {
                   rounded={"md"}
                   mt={{ base: "20px", lg: "0px" }}
                 >
-                  Hi, I am
+                  Hi, I’m
                 </Text>
                 <Box
                   w="100%"
@@ -88,16 +83,11 @@ export default function Home() {
                     ></Image>
                   </HStack>
                 </Box>
-                <Text fontSize={"29px"}>Full Stack Web Developer</Text>
+                <Text fontSize={"29px"}>Full Stack Developer</Text>
                 <Text pt="20px" fontSize={"20px"} lineHeight={"30px"}>
-                  {/* Analytical and detail-oriented Full Stack Developer in MERN
-                  stack. Aims to create world-class web applications while
-                  facilitating organizations in achieving ambitious goals. */}
-                  Dedicated and passionate full-stack web developer with
-                  hands-on experience building websites with MERN stack. Curious
-                  to learn about emerging web technologies and looking for an
-                  opportunity to contribute significantly to an organization
-                  through dedicated effort.
+                  I build software that helps lenders review loan applications
+                  and assess credit risk. I have 2.5+ years of experience building
+                  web applications with React, TypeScript, Node.js, and AWS.
                 </Text>
                 <Box></Box>
                 <Stack pt="30px">
@@ -113,21 +103,16 @@ export default function Home() {
                     }
                   >
                     <Button
-                      id="resume-button-2"
-                      onClick={()=> window.open(`https://drive.google.com/file/d/1KLxIssxzl7nxMnnAF9B-Muaf-URZUU85/view?usp=drive_link`)}
+                      as="a"
+                      id="resume-link-2"
+                      href="/HarshalKitukale-FullStackWebDeveloper.pdf"
+                      download="HarshalKitukale_Resume.pdf"
                       colorScheme="teal"
                       size="md"
                     >
-                      <a
-                        id="resume-link-2"
-                        href="/HarshalKitukale-FullStackWebDeveloper.pdf"
-                        target="_blank"
-                        download = "HarshalKitukale-FullStackWebDeveloper.pdf"
-                      >
-                        <Flex alignItems={"center"} mr={"4px"} ml="10px">
-                          <Text mr="8px">Resume</Text> <BiDownload />
-                        </Flex>
-                      </a>
+                      <Flex id="resume-button-2" alignItems="center" mr="4px" ml="10px">
+                        <Text mr="8px">Resume</Text> <BiDownload />
+                      </Flex>
                     </Button>
                     <Flex w="25%">
                       <Link

@@ -214,22 +214,17 @@ export default function Navbar() {
               </Button>
 
               <Button
+                as="a"
+                id="resume-link-1"
+                href="/HarshalKitukale-FullStackWebDeveloper.pdf"
+                download="HarshalKitukale_Resume.pdf"
                 className="nav-link resume"
-                onClick={()=> window.open(`https://drive.google.com/file/d/1KLxIssxzl7nxMnnAF9B-Muaf-URZUU85/view?usp=drive_link`)}
-                id="resume-button-1"
                 colorScheme="teal"
                 size="md"
               >
-                <a
-                  id="resume-link-1"
-                  href="/HarshalKitukale-FullStackWebDeveloper.pdf"
-                  target="_blank"
-                  download = "HarshalKitukale-FullStackWebDeveloper.pdf"
-                >
-                  <Flex alignItems={"center"} mr={"4px"} ml="10px">
-                    <Text mr="8px">Resume</Text> <BiDownload />
-                  </Flex>
-                </a>
+                <Flex id="resume-button-1" alignItems="center" mr="4px" ml="10px">
+                  <Text mr="8px">Resume</Text> <BiDownload />
+                </Flex>
               </Button>
 
               {/* <Button onClick={toggleColorMode}>
@@ -248,7 +243,6 @@ export default function Navbar() {
             >
               <DrawerExample
                 handleClickScroll={handleClickScroll}
-                // handleResume={handleResume}
               />
             </Flex>
           </Box>

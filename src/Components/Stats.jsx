@@ -1,7 +1,7 @@
 import { Box, Flex, Heading, Image, Link, Stack } from "@chakra-ui/react";
 import React, { useEffect } from "react";
 import GitHubCalendar from "react-github-calendar";
-import Fade from "react-reveal/Fade";
+import Fade from "../Helper/Fade";
 
 const Stats = () => {
   return (

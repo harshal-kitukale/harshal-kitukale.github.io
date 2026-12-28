@@ -13,13 +13,12 @@ import {
   Button,
   Input,
   Flex,
-  Link,
   Text,
   useDisclosure,
   // useColorMode,
 } from "@chakra-ui/react";
 
-export default function DrawerExample({ handleClickScroll, handleResume }) {
+export default function DrawerExample({ handleClickScroll }) {
   const { isOpen, onOpen, onClose } = useDisclosure();
   // const { colorMode, toggleColorMode } = useColorMode();
   const btnRef = useRef();
@@ -44,28 +43,20 @@ export default function DrawerExample({ handleClickScroll, handleResume }) {
                 {colorMode === "light" ? <MoonIcon /> : <SunIcon />}
               </Button> */}
 
-              <Link
+              <Button
+                as="a"
                 id="resume-link-1"
-                href="Harshal_Kitukale_Resume.pdf"
-                download
-                onClick={handleResume}
-                target="_blank"
+                href="/HarshalKitukale-FullStackWebDeveloper.pdf"
+                download="HarshalKitukale_Resume.pdf"
+                className="nav-link resume"
+                ml="20px"
+                colorScheme="teal"
+                size="md"
               >
-                <Button
-                  id="resume-button-1"
-                  class="nav-link resume"
-                  colorScheme="teal"
-                  size="md"
-                  ml="20px"
-                  variant="solid"
-                >
-                  <Flex ml="10px" alignItems={"center"}>
-                    <Button colorScheme="teal">
-                      <Text mr={"4px"}>Resume</Text> <BiDownload />
-                    </Button>
-                  </Flex>
-                </Button>
-              </Link>
+                <Flex id="resume-button-1" alignItems="center" mr="4px" ml="10px">
+                  <Text mr="8px">Resume</Text> <BiDownload />
+                </Flex>
+              </Button>
             </Flex>
           </DrawerHeader>
 

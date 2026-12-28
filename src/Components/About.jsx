@@ -19,7 +19,7 @@ import {
   useColorMode,
 } from "@chakra-ui/react";
 
-import Fade from "react-reveal/Fade";
+import Fade from "../Helper/Fade";
 const BlogTags = (props) => {
   return (
     <HStack spacing={2} marginTop={props.marginTop}>
@@ -134,8 +134,8 @@ const About = () => {
                       : "rgba(230, 250, 255, 0.56) 0px 22px 70px 4px;"
                   }
                 >
-                  <Text>1200+ Hours</Text>
-                  <Text>Full Stack Coding</Text>
+                  <Text>2.5+ Years</Text>
+                  <Text>Full Stack Development</Text>
                 </Box>
 
                 <Box
@@ -149,8 +149,8 @@ const About = () => {
                       : "rgba(230, 250, 255, 0.56) 0px 22px 70px 4px;"
                   }
                 >
-                  <Text>550+ DSA Problems</Text>
-                  <Text>4+ Major Projects</Text>
+                  <Text>AWS Lambda</Text>
+                  <Text>Serverless APIs</Text>
                 </Box>
 
                 <Box
@@ -164,8 +164,8 @@ const About = () => {
                       : "rgba(230, 250, 255, 0.56) 0px 22px 70px 4px;"
                   }
                 >
-                  <Text>100+ Hours</Text>
-                  <Text>Soft Skills</Text>
+                  <Text>Amazon Bedrock</Text>
+                  <Text>Document Extraction</Text>
                 </Box>
               </Flex>
               <Heading fontSize={"28px"} marginTop="1">
@@ -185,11 +185,11 @@ const About = () => {
                 fontSize="lg"
                 id="user-detail-intro"
               >
-                I am a Full Stack Developer in MERN stack with good knowledge of
-                Express, MongoDB, JavaScript, HTML, CSS, and other related
-                technologies. I am passionate about learning new technologies
-                and aim to create world-class web applications that help
-                organizations achieve their ambitious goals.
+                At Idexcel Technologies, I worked on the Cync Loan Origination
+                System. I built React interfaces for lenders to review collateral
+                and rate credit risk for both borrowers and individual loans.
+                I also developed REST APIs with Node.js and AWS Lambda and used
+                Amazon Bedrock to extract structured data from uploaded documents.
               </Text>
               {/* <BlogAuthor name="John Doe" date={new Date('2021-04-06T19:01:27Z')} /> */}
             </Flex>

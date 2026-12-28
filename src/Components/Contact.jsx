@@ -14,7 +14,7 @@ import {
   Button,
 } from "@chakra-ui/react";
 import ContactForm from "../Helper/ContactForm";
-import Fade from "react-reveal/Fade";
+import Fade from "../Helper/Fade";
 import AnimatedEyes from "../Helper/AnimateEyes";
 
 const Testimonial = ({ children }) => {

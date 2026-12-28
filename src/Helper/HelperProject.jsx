@@ -13,7 +13,7 @@ import {
 import { BiLinkExternal } from "react-icons/bi";
 import { BsGithub } from "react-icons/bs";
 import { useEffect } from "react";
-import Fade from "react-reveal/Fade";
+import Fade from "./Fade";
 
 function HelperProject({ image, title, techStack, desc, github, deploy }) {
   return (
