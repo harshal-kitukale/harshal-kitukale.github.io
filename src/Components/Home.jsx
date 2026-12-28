@@ -86,7 +86,7 @@ export default function Home() {
                 <Text fontSize={"29px"}>Full Stack Developer</Text>
                 <Text pt="20px" fontSize={"20px"} lineHeight={"30px"}>
                   I build software that helps lenders review loan applications
-                  and assess credit risk. I have 2.5+ years of experience building
+                  and assess credit risk. I have 3.5+ years of experience building
                   web applications with React, TypeScript, Node.js, and AWS.
                 </Text>
                 <Box></Box>
