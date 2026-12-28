@@ -134,7 +134,7 @@ const About = () => {
                       : "rgba(230, 250, 255, 0.56) 0px 22px 70px 4px;"
                   }
                 >
-                  <Text>2.5+ Years</Text>
+                  <Text>3.5+ Years</Text>
                   <Text>Full Stack Development</Text>
                 </Box>
 
