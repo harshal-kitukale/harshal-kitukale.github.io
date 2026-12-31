@@ -1,3 +1,4 @@
+import { openResumePreview } from "../Helper/openResumePreview";
 import { React, ReactNode, useEffect, useRef } from "react";
 import { MoonIcon, SunIcon, HamburgerIcon } from "@chakra-ui/icons";
 import { BiDownload } from "react-icons/bi";
@@ -47,6 +48,7 @@ export default function DrawerExample({ handleClickScroll }) {
                 as="a"
                 id="resume-link-1"
                 href="/HarshalKitukale-FullStackWebDeveloper.pdf"
+                onClick={openResumePreview}
                 download="HarshalKitukale_Resume.pdf"
                 className="nav-link resume"
                 ml="20px"

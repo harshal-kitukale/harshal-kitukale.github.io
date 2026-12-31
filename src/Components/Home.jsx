@@ -1,3 +1,4 @@
+import { openResumePreview } from "../Helper/openResumePreview";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import {
@@ -106,6 +107,7 @@ export default function Home() {
                       as="a"
                       id="resume-link-2"
                       href="/HarshalKitukale-FullStackWebDeveloper.pdf"
+                      onClick={openResumePreview}
                       download="HarshalKitukale_Resume.pdf"
                       colorScheme="teal"
                       size="md"

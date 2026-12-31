@@ -1,3 +1,4 @@
+import { openResumePreview } from "../Helper/openResumePreview";
 import { React, useEffect, } from "react";
 import {
   Box,
@@ -217,6 +218,7 @@ export default function Navbar() {
                 as="a"
                 id="resume-link-1"
                 href="/HarshalKitukale-FullStackWebDeveloper.pdf"
+                onClick={openResumePreview}
                 download="HarshalKitukale_Resume.pdf"
                 className="nav-link resume"
                 colorScheme="teal"
